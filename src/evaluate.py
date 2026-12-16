@@ -14,6 +14,8 @@ clf = LogisticRegression(C=10, max_iter=5000).fit(np.array([feats(x) for x in d[
 dev = "mps" if torch.backends.mps.is_available() else "cpu"
 nets = {}
 for n in ("plain", "aug", "aug_extra", "v2", "v3_mnv2"):
+    if not os.path.exists(f"artifacts/{n}.pt"):   # các bản thử (ablation) không được commit; chỉ so những bản có sẵn
+        print("bỏ qua", n, "(không có artifacts/%s.pt)" % n); continue
     m = TamperNet(False, arch="mnv2" if n == "v3_mnv2" else "mnv3s"); m.load_state_dict(torch.load(f"artifacts/{n}.pt")); nets[n] = m.to(dev).eval()
 
 
