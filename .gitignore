@@ -19,3 +19,7 @@ android/build/
 android/app/build/
 android/local.properties
 .DS_Store
+# slide: không commit thư viện, bản PDF/ảnh xem thử; video mô phỏng chứa khung hình camera thật nên giữ cục bộ
+slides/node_modules/
+slides/*.pdf
+video/

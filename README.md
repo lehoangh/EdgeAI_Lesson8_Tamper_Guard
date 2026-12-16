@@ -243,6 +243,12 @@ Output đã được làm sạch bằng `src/clean_notebook.py` (bỏ thanh ti�
 
 > Lưu ý: app **chưa được build** trên máy phát triển (chưa cài Android SDK) và chưa chạy trên điện thoại thật. Số đo trên thiết bị ở trên lấy từ AI Hub (Galaxy S25 trên đám mây).
 
+## Slide và video
+
+- `slides/tamper_guard.pptx`: 11 slide theo khung COLE của khóa (nền lấy từ deck Buổi 4), có ghi chú thuyết trình cho từng slide (khoảng 7 phút). Tạo bằng `cd slides && npm install && node build_deck.js`. Slide 1 chưa ghi tên nhóm, cần điền.
+- `src/make_demo_video.py`: tạo video **mô phỏng trên PC** (`video/demo_simulation.mp4`, khoảng 49 giây). Video chạy đúng logic của app (học cảnh 24 khung, hai nhánh, hợp bằng HOẶC, làm mượt 6/10 và 2/10) với hai model INT8 do AI Hub tạo, chạy onnxruntime trên CPU.
+  Đây **không phải video quay trên điện thoại**, và đề bài yêu cầu quay thiết bị đang chạy. Video này chỉ để dự phòng và để tập kịch bản. Đoạn khung hình được chọn là đoạn ánh sáng ổn định nhất của một camera test, và vật che do mã tạo ra. Video chứa khung hình camera thật nên không được commit.
+
 ## Phần nào lấy từ mã nguồn mẫu, phần nào nhóm tự viết
 
 | Phần | Nguồn |
