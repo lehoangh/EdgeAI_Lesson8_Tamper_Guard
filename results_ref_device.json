@@ -1,0 +1,21 @@
+{
+ "quantize": "jgoje17d5",
+ "compile_float": "jpvjz1ymp",
+ "compile_int8": "jp0ne1n65",
+ "profile_float": "jg9693vlg",
+ "profile_int8": "jgdj7rweg",
+ "float": {
+  "inference_us": 314,
+  "peak_mem_mb": 27.79216,
+  "compute_units": {
+   "NPU": 55
+  }
+ },
+ "int8": {
+  "inference_us": 234,
+  "peak_mem_mb": 28.392736,
+  "compute_units": {
+   "NPU": 57
+  }
+ }
+}

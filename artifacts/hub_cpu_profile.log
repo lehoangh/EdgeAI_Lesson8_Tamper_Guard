@@ -1,0 +1,39 @@
+[31m
+===WARNING===
+
+submit_profile_job is deprecated and will be removed in a future release. Use submit_inference_job(..., profile=True) going forward. submit_profile_job now returns an InferenceJob.
+
+===WARNING===
+[0m
+Input data was not specified. Random data will be used for inputs.
+Scheduled inference job (j5qjro44g) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/j5qjro44g/
+
+[31m
+===WARNING===
+
+submit_profile_job is deprecated and will be removed in a future release. Use submit_inference_job(..., profile=True) going forward. submit_profile_job now returns an InferenceJob.
+
+===WARNING===
+[0m
+Input data was not specified. Random data will be used for inputs.
+Scheduled inference job (jgjj244eg) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jgjj244eg/
+
+[31m
+===WARNING===
+
+submit_profile_job is deprecated and will be removed in a future release. Use submit_inference_job(..., profile=True) going forward. submit_profile_job now returns an InferenceJob.
+
+===WARNING===
+[0m
+Input data was not specified. Random data will be used for inputs.
+Scheduled inference job (jgz1jkkxp) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jgz1jkkxp/
+
+float_cpu {'job': 'j5qjro44g', 'inference_us': 2533}
+Waiting for inference job (jgjj244eg) completion. Type Ctrl+C to stop waiting at any time.
+    ⏳ CREATED               ░░░ 0/3        ⏳ CREATED               ░░░ 0/3 .      ⏳ CREATED               ░░░ 0/3 ..     ⏳ CREATED               ░░░ 0/3 ...    ⏳ CREATED               ░░░ 0/3        ⏳ CREATED               ░░░ 0/3 .      ⏳ CREATED               ░░░ 0/3 ..     ⏳ CREATED               ░░░ 0/3 ...    ⏳ CREATED               ░░░ 0/3        ⏳ CREATED               ░░░ 0/3 .      ✅ SUCCESS                          
+float_gpu {'job': 'jgjj244eg', 'inference_us': 1871}
+int8_cpu {'job': 'jgz1jkkxp', 'inference_us': 974}
+FIN

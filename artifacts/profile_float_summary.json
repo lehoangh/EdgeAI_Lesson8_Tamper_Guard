@@ -1,0 +1,42 @@
+{
+ "estimated_inference_time": 286,
+ "estimated_inference_peak_memory": 156749824,
+ "first_load_time": 307293,
+ "first_load_peak_memory": 152883200,
+ "warm_load_time": 109269,
+ "warm_load_peak_memory": 144384000,
+ "compile_time": 0,
+ "compile_peak_memory": 0,
+ "compile_memory_increase_range": [
+  0,
+  0
+ ],
+ "compile_memory_peak_range": [
+  0,
+  0
+ ],
+ "first_load_memory_increase_range": [
+  63972560,
+  73315424
+ ],
+ "first_load_memory_peak_range": [
+  70717440,
+  80060304
+ ],
+ "warm_load_memory_increase_range": [
+  0,
+  5677264
+ ],
+ "warm_load_memory_peak_range": [
+  4145152,
+  34936064
+ ],
+ "inference_memory_increase_range": [
+  0,
+  33280
+ ],
+ "inference_memory_peak_range": [
+  16384,
+  28740528
+ ]
+}

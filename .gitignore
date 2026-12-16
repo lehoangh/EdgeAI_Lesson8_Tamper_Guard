@@ -1,0 +1,21 @@
+# dữ liệu của ngân hàng (ảnh camera thật): không đưa lên git
+data/
+# artifacts: chỉ giữ số đo, nhật ký, đầu ra thiết bị và checkpoint cuối
+artifacts/*
+!artifacts/*.json
+!artifacts/*.log
+!artifacts/device_out_*.npy
+!artifacts/v3_mnv2.pt
+!artifacts/v1_logit_output/
+!artifacts/v2_mnv3_prob_output/
+!artifacts/v3_mnv2_concat_output/
+# đề bài của khóa (không phải sản phẩm của nhóm)
+Buoi8_de_bai_capstone.docx
+*.npz
+.ipynb_checkpoints/
+__pycache__/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.DS_Store

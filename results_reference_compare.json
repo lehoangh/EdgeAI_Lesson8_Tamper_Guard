@@ -1,0 +1,36 @@
+{
+ "threshold_from_val_p99": 0.7540357053279866,
+ "test_false_alarm": 0.0,
+ "dataset_occluded": {
+  "recall": 0.98,
+  "auc": 1.0
+ },
+ "solid_dark": {
+  "recall": 1.0,
+  "auc": 1.0
+ },
+ "noise": {
+  "recall": 0.985,
+  "auc": 0.999
+ },
+ "patch": {
+  "recall": 0.05,
+  "auc": 0.663
+ },
+ "blur": {
+  "recall": 0.955,
+  "auc": 1.0
+ },
+ "gradient": {
+  "recall": 0.995,
+  "auc": 1.0
+ },
+ "solid_bright": {
+  "recall": 0.995,
+  "auc": 1.0
+ },
+ "texture_dark": {
+  "recall": 0.995,
+  "auc": 1.0
+ }
+}

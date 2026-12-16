@@ -1,0 +1,5 @@
+{
+ "tflite_float": 9.509,
+ "tflite_int8": 2.873,
+ "onnx_fp32": 9.526
+}

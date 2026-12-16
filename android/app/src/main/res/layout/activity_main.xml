@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/mode" android:text="Model: INT8"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/gallery" android:text="Ảnh trong máy"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/live" android:text="Camera"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/learn" android:text="Học cảnh"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/status" android:text="…" android:textSize="22sp" android:textStyle="bold"
+        android:gravity="center" android:padding="8dp" android:textColor="#FFFFFF" android:background="#2E7D32"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.camera.view.PreviewView android:id="@+id/preview"
+            android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@+id/image" android:adjustViewBounds="true" android:scaleType="fitCenter"
+            android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <TextView android:id="@+id/text" android:typeface="monospace" android:textSize="14sp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

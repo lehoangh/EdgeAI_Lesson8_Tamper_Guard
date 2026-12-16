@@ -1,0 +1,44 @@
+{
+ "threshold": 0.7,
+ "n_images": 400,
+ "int8": {
+  "job": "jp8lww0og",
+  "false_alarm": 0.016666666666666666,
+  "normal_max": 0.7469174861907959,
+  "dataset_occluded": {
+   "recall": 1.0,
+   "median": 0.8698274195194244,
+   "auc": 0.9997222222222222
+  },
+  "patch_other_cam": {
+   "recall": 0.9833333333333333,
+   "median": 0.8081792891025543,
+   "auc": 0.998611111111111
+  },
+  "patch_same_cam": {
+   "recall": 0.31666666666666665,
+   "median": 0.5574581325054169,
+   "auc": 0.7075
+  }
+ },
+ "float": {
+  "job": "jpej44285",
+  "false_alarm": 0.016666666666666666,
+  "normal_max": 0.7444633841514587,
+  "dataset_occluded": {
+   "recall": 1.0,
+   "median": 0.9321690499782562,
+   "auc": 1.0
+  },
+  "patch_other_cam": {
+   "recall": 0.9833333333333333,
+   "median": 0.8086977899074554,
+   "auc": 0.9994444444444444
+  },
+  "patch_same_cam": {
+   "recall": 0.31666666666666665,
+   "median": 0.5717227756977081,
+   "auc": 0.7102777777777778
+  }
+ }
+}

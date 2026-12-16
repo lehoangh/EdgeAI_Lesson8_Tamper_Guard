@@ -1,0 +1,14 @@
+{
+ "float_cpu": {
+  "job": "j5qjro44g",
+  "inference_us": 2533
+ },
+ "float_gpu": {
+  "job": "jgjj244eg",
+  "inference_us": 1871
+ },
+ "int8_cpu": {
+  "job": "jgz1jkkxp",
+  "inference_us": 974
+ }
+}

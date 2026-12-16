@@ -1,0 +1,9 @@
+ep0 loss 0.201 val_acc 0.9464 (11s)
+ep1 loss 0.012 val_acc 0.9750 (15s)
+ep2 loss 0.007 val_acc 1.0000 (18s)
+ep3 loss 0.005 val_acc 0.9750 (22s)
+ep4 loss 0.001 val_acc 1.0000 (25s)
+ep5 loss 0.001 val_acc 1.0000 (29s)
+ep6 loss 0.002 val_acc 1.0000 (33s)
+ep7 loss 0.001 val_acc 1.0000 (36s)
+best val acc 1.0

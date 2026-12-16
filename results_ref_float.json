@@ -1,0 +1,97 @@
+{
+ "model": "artifacts/refnet.onnx",
+ "all": {
+  "threshold": 0.6539,
+  "val_normal_max": 0.7429,
+  "test_false_alarm": 0.0,
+  "test_normal_max": 0.5648,
+  "dataset_occluded": {
+   "recall": 1.0,
+   "auc": 1.0,
+   "median": 0.9
+  },
+  "solid_dark": {
+   "recall": 1.0,
+   "auc": 1.0,
+   "median": 0.907
+  },
+  "noise": {
+   "recall": 0.995,
+   "auc": 1.0,
+   "median": 0.88
+  },
+  "blur": {
+   "recall": 0.975,
+   "auc": 1.0,
+   "median": 0.804
+  },
+  "gradient": {
+   "recall": 0.995,
+   "auc": 1.0,
+   "median": 0.845
+  },
+  "texture_dark": {
+   "recall": 1.0,
+   "auc": 1.0,
+   "median": 0.891
+  },
+  "patch_same_cam": {
+   "recall": 0.28,
+   "auc": 0.655,
+   "median": 0.388
+  },
+  "patch_other_cam": {
+   "recall": 0.995,
+   "auc": 1.0,
+   "median": 0.761
+  },
+  "test_normal_median": 0.086
+ },
+ "near": {
+  "threshold": 0.7073,
+  "val_normal_max": 0.7521,
+  "test_false_alarm": 0.0,
+  "test_normal_max": 0.6784,
+  "dataset_occluded": {
+   "recall": 1.0,
+   "auc": 1.0,
+   "median": 0.933
+  },
+  "solid_dark": {
+   "recall": 1.0,
+   "auc": 1.0,
+   "median": 0.937
+  },
+  "noise": {
+   "recall": 0.99,
+   "auc": 1.0,
+   "median": 0.92
+  },
+  "blur": {
+   "recall": 0.96,
+   "auc": 1.0,
+   "median": 0.837
+  },
+  "gradient": {
+   "recall": 0.99,
+   "auc": 1.0,
+   "median": 0.882
+  },
+  "texture_dark": {
+   "recall": 0.995,
+   "auc": 1.0,
+   "median": 0.931
+  },
+  "patch_same_cam": {
+   "recall": 0.33,
+   "auc": 0.835,
+   "median": 0.574
+  },
+  "patch_other_cam": {
+   "recall": 0.99,
+   "auc": 1.0,
+   "median": 0.817
+  },
+  "test_normal_median": 0.082
+ }
+}

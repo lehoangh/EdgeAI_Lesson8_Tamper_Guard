@@ -1,0 +1,76 @@
+{
+ "test_original": {
+  "baseline_cpu": 1.0,
+  "cnn_plain": 1.0,
+  "cnn_aug": 0.9075,
+  "cnn_aug_extra": 0.9425,
+  "cnn_v2": 0.995,
+  "cnn_v3_mnv2": 1.0
+ },
+ "stress_recall_per_kind": {
+  "solid_dark (seen)": {
+   "baseline_cpu": 1.0,
+   "cnn_plain": 1.0,
+   "cnn_aug": 1.0,
+   "cnn_aug_extra": 1.0,
+   "cnn_v2": 1.0,
+   "cnn_v3_mnv2": 1.0
+  },
+  "noise (seen)": {
+   "baseline_cpu": 0.0,
+   "cnn_plain": 0.06,
+   "cnn_aug": 1.0,
+   "cnn_aug_extra": 1.0,
+   "cnn_v2": 1.0,
+   "cnn_v3_mnv2": 1.0
+  },
+  "patch (seen)": {
+   "baseline_cpu": 0.0,
+   "cnn_plain": 0.0,
+   "cnn_aug": 0.79,
+   "cnn_aug_extra": 0.485,
+   "cnn_v2": 0.015,
+   "cnn_v3_mnv2": 0.0
+  },
+  "blur (unseen)": {
+   "baseline_cpu": 0.07,
+   "cnn_plain": 0.535,
+   "cnn_aug": 0.83,
+   "cnn_aug_extra": 0.865,
+   "cnn_v2": 0.14,
+   "cnn_v3_mnv2": 0.94
+  },
+  "gradient (unseen)": {
+   "baseline_cpu": 0.505,
+   "cnn_plain": 0.235,
+   "cnn_aug": 0.975,
+   "cnn_aug_extra": 0.99,
+   "cnn_v2": 0.685,
+   "cnn_v3_mnv2": 0.86
+  },
+  "solid_bright (unseen)": {
+   "baseline_cpu": 0.915,
+   "cnn_plain": 0.42,
+   "cnn_aug": 0.99,
+   "cnn_aug_extra": 0.99,
+   "cnn_v2": 0.805,
+   "cnn_v3_mnv2": 1.0
+  },
+  "texture_dark (unseen)": {
+   "baseline_cpu": 0.0,
+   "cnn_plain": 0.465,
+   "cnn_aug": 1.0,
+   "cnn_aug_extra": 1.0,
+   "cnn_v2": 0.715,
+   "cnn_v3_mnv2": 0.155
+  }
+ },
+ "stress_false_alarm": {
+  "baseline_cpu": 0.0,
+  "cnn_plain": 0.0,
+  "cnn_aug": 0.185,
+  "cnn_aug_extra": 0.115,
+  "cnn_v2": 0.01,
+  "cnn_v3_mnv2": 0.0
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "device": "Samsung Galaxy S25",
+ "jobs": {
+  "device": "Samsung Galaxy S25",
+  "model_id": "mno3x1xpg",
+  "compile_float": "jp229z26p",
+  "profile_float": "jprz27kk5",
+  "quantize": "jgkjqweyp",
+  "compile_int8": "jgnjmdlvp",
+  "profile_int8": "jgdjqyekg"
+ },
+ "inference_float": "jprz2mye5",
+ "float": {
+  "acc": 0.995,
+  "false_alarm": 0.01,
+  "recall_by_cover": {
+   "0.3": 1.0,
+   "0.5": 1.0,
+   "0.7": 1.0,
+   "0.9": 1.0,
+   "1.0": 1.0
+  },
+  "ratio_mae": 0.007312011905014515,
+  "inference_us": 286,
+  "peak_mem_mb": 28.740528,
+  "compute_units": {
+   "NPU": 123
+  },
+  "model_mb": null
+ },
+ "inference_int8": "jgnjmdrmp",
+ "int8": {
+  "acc": 0.5,
+  "false_alarm": 0.0,
+  "recall_by_cover": {
+   "0.3": 0.0,
+   "0.5": 0.0,
+   "0.7": 0.0,
+   "0.9": 0.0,
+   "1.0": 0.0
+  },
+  "ratio_mae": 0.13560466468334198,
+  "inference_us": 209,
+  "peak_mem_mb": 29.974768,
+  "compute_units": {
+   "NPU": 135
+  },
+  "model_mb": null
+ }
+}

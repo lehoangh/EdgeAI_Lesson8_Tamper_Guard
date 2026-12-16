@@ -1,0 +1,36 @@
+{
+ "false_alarm_test_normals": {
+  "float": 0.0,
+  "int8_qdq": 0.0
+ },
+ "recall": {
+  "solid_dark (đã thấy)": {
+   "float": 1.0,
+   "int8_qdq": 1.0
+  },
+  "noise (đã thấy)": {
+   "float": 1.0,
+   "int8_qdq": 1.0
+  },
+  "patch (không dùng khi train v3)": {
+   "float": 0.0,
+   "int8_qdq": 0.0
+  },
+  "blur (chưa thấy)": {
+   "float": 0.94,
+   "int8_qdq": 0.225
+  },
+  "gradient (chưa thấy)": {
+   "float": 0.86,
+   "int8_qdq": 0.585
+  },
+  "solid_bright (chưa thấy)": {
+   "float": 1.0,
+   "int8_qdq": 0.98
+  },
+  "texture_dark (chưa thấy)": {
+   "float": 0.155,
+   "int8_qdq": 0.08
+  }
+ }
+}

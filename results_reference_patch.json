@@ -1,0 +1,24 @@
+{
+ "L7": {
+  "test_false_alarm": 0.0,
+  "patch_same_cam": {
+   "recall": 0.035,
+   "auc": 0.682
+  },
+  "patch_other_cam": {
+   "recall": 0.84,
+   "auc": 0.999
+  }
+ },
+ "L14": {
+  "test_false_alarm": 0.0,
+  "patch_same_cam": {
+   "recall": 0.23,
+   "auc": 0.719
+  },
+  "patch_other_cam": {
+   "recall": 1.0,
+   "auc": 1.0
+  }
+ }
+}
