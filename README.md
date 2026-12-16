@@ -220,6 +220,11 @@ python3 src/stress_int8.py
 ```
 Hoặc mở `capstone_tamper.ipynb` và chạy lần lượt. Huấn luyện mất khoảng 7 phút trên Apple M5 Pro (MPS).
 
+`capstone_tamper.ipynb` được commit **kèm output** của một lần chạy lại toàn bộ từ đầu (15 cell code, không lỗi, khoảng 1 giờ 30 phút, phần lớn là chờ AI Hub).
+Lần chạy lại tạo job AI Hub mới, nên mã job trong output khác với mã job trong các bảng của README (README dùng lần chạy đầu).
+Con số thì giống nhau: độ chính xác, báo nhầm, recall và sai số tỉ lệ che trùng khớp hoàn toàn; thời gian suy luận chênh vài micro giây (ví dụ INT8 nhánh 1: 242 µs và 240 µs).
+Output đã được làm sạch bằng `src/clean_notebook.py` (bỏ thanh tiến trình, đường dẫn cá nhân, tên camera nếu có).
+
 ### App Android (điện thoại SM8750)
 
 1. Đặt bốn model vào `android/app/src/main/assets/models/` (đã có sẵn trong repo này):
